@@ -12,5 +12,5 @@
 
 ## Click here to go to the:  
 [1. Linux setup and hardening page](https://github.com/lightiv/deweb/wiki/Ubuntu-Linux-Install-Guide,-A-Sound-Foundation)  
-[2. DeWeb Full/Sentry/Validator setup page](https://github.com/lightiv/deweb/wiki/DeWeb-Full-Sentry-Validator-Setup-With-Best-Practices) 
+[2. DeWeb Full/Sentry/Validator setup page](https://github.com/lightiv/deweb/wiki/DeWeb-Full-Sentry-Validator-Setup-With-Best-Practices)  
 [3. Deploy DWS To Akash Network (Sentry or Validator)](https://github.com/lightiv/deweb/wiki/Deploy-DWS-To-Akash-Network-(Sentry-or-Validator)) 
