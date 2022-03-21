@@ -13,4 +13,3 @@
 ## Click here to go to the:  
 [1. Linux setup and hardening page](https://github.com/lightiv/deweb/wiki/Ubuntu-Linux-Install-Guide,-A-Sound-Foundation)  
 [2. DeWeb Full/Sentry/Validator setup page](https://github.com/lightiv/deweb/wiki/DeWeb-Full-Sentry-Validator-Setup-With-Best-Practices)  
-[3. DeWeb Gravity Bridge setup page](https://github.com/lightiv/DeWeb/wiki/DeWeb-Gravity-Bridge-Setup)  
