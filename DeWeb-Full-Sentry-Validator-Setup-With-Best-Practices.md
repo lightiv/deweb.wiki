@@ -1,4 +1,4 @@
-![SkyNet | Validators](https://github.com/DeWeb-network/DeWeb/blob/main/assets/DeWeb-logo.png)
+![DEWEB](https://dws-images.s3.filebase.com/logo_DWS.png)
 
 [We have harden our Linux installation and now we can begin with our installation](https://github.com/lightiv/DeWeb/wiki/Ubuntu-Linux-Install-Guide,-A-Sound-Foundation)  
 
