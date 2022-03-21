@@ -147,7 +147,7 @@ For a Both:
 
 To prevent spam transactions edit the following entry:
 
-```minimum-gas-prices = "0.0001DeWeb"```
+```minimum-gas-prices = "0.0001udeweb"```
 
 ***
 ### SENTRY NODE INSTALL - VALIDATOR INSTALLATION IF AFTER THIS SECTION
@@ -350,7 +350,7 @@ dewebd tx staking create-validator --amount=1000000uakt --pubkey=$(deweb tenderm
 ```  
 or  
 ```
-dewebd tx staking create-validator --amount=1000000uakt --pubkey=dewebvalconspub1<ADDRESS> --moniker="<GIVE_YOUR_VALIDATOR_A_NAME>" --chain-id=dewebnet-1 --commission-rate="0.10" --commission-max-rate="0.20" --commission-max-change-rate="0.01" --min-self-delegation="1" --fees 5000uakt --ledger --from=<KEY_NAME_YOU_GAVE_ABOVE> --node http://DeWeb-rpc-addr:26657/
+dewebd tx staking create-validator --amount=1000000uakt --pubkey=dewebvalconspub1<ADDRESS> --moniker="<GIVE_YOUR_VALIDATOR_A_NAME>" --chain-id=deweb-testnet-0 --commission-rate="0.10" --commission-max-rate="0.20" --commission-max-change-rate="0.01" --min-self-delegation="1" --fees 5000uakt --ledger --from=<KEY_NAME_YOU_GAVE_ABOVE> --node http://DeWeb-rpc-addr:26657/
 ```
 
 The above should have been successful.  If not, reach out to me on Telegram, [@SkyNet_Validators](https://t.me/SkyNet_Validators) and or on our DeWeb Discord channel, ```#validators-mainnet```  
@@ -358,7 +358,7 @@ The above should have been successful.  If not, reach out to me on Telegram, [@S
 ### Edit our Validator to personalized it
 
 ```
-dewebd tx staking edit-validator --identity=<KEYBASE_ID> --details "<YOUR_PERSONALIZED_MESSAGE>" --security-contact "<EMAIL_ADDRESS" --website "<WEBSITE>" --fees 5000uakt --ledger --indent --moniker <GIVE_YOUR_VALIDATOR_A_NAME> --from <KEY_NAME_YOU_GAVE_ABOVE> --chain-id dewebnet-2 --node http://DeWeb-rpc-addr:26657/
+dewebd tx staking edit-validator --identity=<KEYBASE_ID> --details "<YOUR_PERSONALIZED_MESSAGE>" --security-contact "<EMAIL_ADDRESS" --website "<WEBSITE>" --fees 5000uakt --ledger --indent --moniker <GIVE_YOUR_VALIDATOR_A_NAME> --from <KEY_NAME_YOU_GAVE_ABOVE> --chain-id deweb-testnet-0 --node http://DeWeb-rpc-addr:26657/
 ```
 
 If you want an image for your validator, create an account at https://keybase.io and add a profile picture.  Then add it to the above command ```'--identity='```.  It might take a little bit of time to show in the explorer.
@@ -369,19 +369,19 @@ If you want an image for your validator, create an account at https://keybase.io
 
 Our preferred method is to use a service to start the node
 
-Fetch deweb location path and use it for 'WorkingDirectory' & 'ExecStart' in the next step
+Fetch dewebd location path and use it for 'WorkingDirectory' & 'ExecStart' in the next step
 
-```which deweb```
+```which dewebd```
 
 The above command will output the following:
 
-```/usr/bin/deweb```
+```/usr/bin/dewebd```
 
-Make deweb a system service
+Make dewebd a system service
 
-```sudo nano /lib/systemd/system/deweb.service```
+```sudo nano /lib/systemd/system/dewebd.service```
 
-Paste the following into the above deweb.service files:  
+Paste the following into the above dewebd.service files:  
 
 ```
 [Unit]
@@ -404,8 +404,8 @@ WantedBy=multi-user.target
 
 Enable and start the system service using:  
 ```
-sudo systemctl enable deweb.service
-sudo systemctl start dDeweb.service
+sudo systemctl enable dewebd.service
+sudo systemctl start dewebd.service
 ```
 
 ***
