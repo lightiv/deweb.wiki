@@ -128,7 +128,7 @@ On this screen you will have a list of providers bidding for your deployment.  C
 
 ![Successful Deployment](https://akashlytics-skynet.s3.filebase.com/7-Successful-Deployment.png)
 
-A free IMPORTANT things to note on this screen.  The `Provider:` address you will use to access your deployment as shown below.  Akash maps the ports you specified above to random port numbers with is provided to you in the `Forwarded Ports` at the bottom of the `Deployment detail` window.  You will utilize the provide random port number which is the left number in the provided pairs at the bottom of the screen.
+A few IMPORTANT things to note on this screen.  The `Provider:` address you will use to access your deployment as shown below.  Akash maps the ports you specified above to random port numbers with is provided to you in the `Forwarded Ports` at the bottom of the `Deployment detail` window.  You will utilize the provide random port number which is the left number in the provided pairs at the bottom of the screen.
 
 ```
 Provider: akash-cluster01-atl1.dlinodes.com  
