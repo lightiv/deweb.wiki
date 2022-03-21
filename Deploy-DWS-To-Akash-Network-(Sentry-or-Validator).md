@@ -101,6 +101,53 @@ deployment:
       count: 1  
 ```  
 
+Press the `CREATE DEPLOYMENT ->` button to go to the `Accept Bids` screen.  
+Accept the default `AKT 5` and click `DEPOSIT` button.  
+Click the `APPROVE` button.  
+
+### Note about Pruning and Akash  
+
+I am suggesting that you use an aggressive pruning strategy due to the current lack of persistent storage with Akash.  The next upgrade of Akash will include persistent storage but for now consider the following changes in your app.toml file:  
+
+```  
+pruning = "custom"
+
+# These are applied if and only if the pruning strategy is custom.
+pruning-keep-recent = "3000"  
+pruning-keep-every = "0"  
+pruning-interval = "10"  
+```  
+
+#### Accept A Bid
+
+On this screen you will have a list of providers bidding for your deployment.  Choose one can click the `ACCEPT BID` and then `APPROVE` buttons.  
+
+![Accept Bids](https://akashlytics-skynet.s3.filebase.com/6-Accept-Bids.png)  
+
+#### You should see the following successful deployment screen:  
+
+![Successful Deployment](https://akashlytics-skynet.s3.filebase.com/7-Successful-Deployment.png)
+
+A free IMPORTANT things to note on this screen.  The `Provider:` address you will use to access your deployment as shown below.  Akash maps the ports you specified above to random port numbers with is provided to you in the `Forwarded Ports` at the bottom of the `Deployment detail` window.  You will utilize the provide random port number which is the left number in the provided pairs at the bottom of the screen.
+
+```
+Provider: akash-cluster01-atl1.dlinodes.com  
+Forwarded Ports: 32013 (-22322)  
+```  
+
+You will need the above information to log into your deployment.  See the following example:  
+```  
+ssh -p 32013 -i ~/.ssh/id_rsa root@akash-cluster01-atl1.dlinodes.com  
+```  
+
+![Logged In To Deployment](https://akashlytics-skynet.s3.filebase.com/Logged-Into-Deployment.png)  
+
+## Now that your are logged in you can configure your Sentry or Validator as you normally would.  Not that this Ubuntu 20.04 is a minimalized one but I have added back in the needed tools for installing your Sentry or Validator.
+
+
+
+
+
 
 
 
