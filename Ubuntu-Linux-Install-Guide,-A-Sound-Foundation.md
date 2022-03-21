@@ -298,4 +298,4 @@ source .profile
 
 #### Now that Linux is setup and hardened, lets move to the next step.  Configure an enterprise class DeWeb Full/Sentry/Validator secured by best practice network architecture, Ledger Nano based keys and NGINX Rate Control DDoS protection:  
 
-[GO -> DeWeb Full/Sentry/Validator node Installation Guide.](https://github.com/lightiv/DeWeb/wiki/DeWeb-Full-Sentry-Validator-Setup-With-Best-Practices)
+[GO -> DeWeb Full/Sentry/Validator node Installation Guide.](https://github.com/lightiv/deweb/wiki/DeWeb-Full-Sentry-Validator-Setup-With-Best-Practices)
