@@ -346,11 +346,11 @@ Lets create our first key.  Note that I had already created and DeWeb address wi
 The command should look like this but I kept getting an error so I just ran ```dewebd tendermint show-validator``` and replaced the ```$(DeWebd tendermint show-validator)``` with the actual key.  See the 'or' below:
 
 ```
-DeWebd tx staking create-validator --amount=1000000uakt --pubkey=$(deweb tendermint show-validator) --moniker="<GIVE_YOUR_VALIDATOR_A_NAME>" --chain-id=dewebnet-1 --commission-rate="0.10" --commission-max-rate="0.20" --commission-max-change-rate="0.01" --min-self-delegation="1" --fees 5000uakt --ledger --from=<KEY_NAME_YOU_GAVE_ABOVE> --node <THIS_URL_NEEDS_POINT_TO_AN_ACCESSIBLE_RPC_NODE>
+dewebd tx staking create-validator --amount=1000000uakt --pubkey=$(deweb tendermint show-validator) --moniker="<GIVE_YOUR_VALIDATOR_A_NAME>" --chain-id=dewebnet-1 --commission-rate="0.10" --commission-max-rate="0.20" --commission-max-change-rate="0.01" --min-self-delegation="1" --fees 5000uakt --ledger --from=<KEY_NAME_YOU_GAVE_ABOVE> --node <THIS_URL_NEEDS_POINT_TO_AN_ACCESSIBLE_RPC_NODE>
 ```  
 or  
 ```
-DeWebd tx staking create-validator --amount=1000000uakt --pubkey=dewebvalconspub1<ADDRESS> --moniker="<GIVE_YOUR_VALIDATOR_A_NAME>" --chain-id=dewebnet-1 --commission-rate="0.10" --commission-max-rate="0.20" --commission-max-change-rate="0.01" --min-self-delegation="1" --fees 5000uakt --ledger --from=<KEY_NAME_YOU_GAVE_ABOVE> --node http://DeWeb-rpc-addr:26657/
+dewebd tx staking create-validator --amount=1000000uakt --pubkey=dewebvalconspub1<ADDRESS> --moniker="<GIVE_YOUR_VALIDATOR_A_NAME>" --chain-id=dewebnet-1 --commission-rate="0.10" --commission-max-rate="0.20" --commission-max-change-rate="0.01" --min-self-delegation="1" --fees 5000uakt --ledger --from=<KEY_NAME_YOU_GAVE_ABOVE> --node http://DeWeb-rpc-addr:26657/
 ```
 
 The above should have been successful.  If not, reach out to me on Telegram, [@SkyNet_Validators](https://t.me/SkyNet_Validators) and or on our DeWeb Discord channel, ```#validators-mainnet```  
@@ -358,7 +358,7 @@ The above should have been successful.  If not, reach out to me on Telegram, [@S
 ### Edit our Validator to personalized it
 
 ```
-DeWebd tx staking edit-validator --identity=<KEYBASE_ID> --details "<YOUR_PERSONALIZED_MESSAGE>" --security-contact "<EMAIL_ADDRESS" --website "<WEBSITE>" --fees 5000uakt --ledger --indent --moniker <GIVE_YOUR_VALIDATOR_A_NAME> --from <KEY_NAME_YOU_GAVE_ABOVE> --chain-id dewebnet-2 --node http://DeWeb-rpc-addr:26657/
+dewebd tx staking edit-validator --identity=<KEYBASE_ID> --details "<YOUR_PERSONALIZED_MESSAGE>" --security-contact "<EMAIL_ADDRESS" --website "<WEBSITE>" --fees 5000uakt --ledger --indent --moniker <GIVE_YOUR_VALIDATOR_A_NAME> --from <KEY_NAME_YOU_GAVE_ABOVE> --chain-id dewebnet-2 --node http://DeWeb-rpc-addr:26657/
 ```
 
 If you want an image for your validator, create an account at https://keybase.io and add a profile picture.  Then add it to the above command ```'--identity='```.  It might take a little bit of time to show in the explorer.
