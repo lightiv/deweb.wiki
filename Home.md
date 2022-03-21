@@ -11,6 +11,6 @@
 #### We will first start by building on a strong Ubuntu Linux foundation.  Then we will configure our DeWeb node.
 
 ## Click here to go to the:  
-[1. Linux setup and hardening page](https://github.com/lightiv/DeWeb/wiki/Ubuntu-Linux-Install-Guide,-A-Sound-Foundation)  
+[1. Linux setup and hardening page](https://github.com/lightiv/deweb/wiki/Ubuntu-Linux-Install-Guide,-A-Sound-Foundation)  
 [2. DeWeb Full/Sentry/Validator setup page](https://github.com/lightiv/DeWeb/wiki/DeWeb-Full-Sentry-Validator-Setup-With-Best-Practices)  
 [3. DeWeb Gravity Bridge setup page](https://github.com/lightiv/DeWeb/wiki/DeWeb-Gravity-Bridge-Setup)  
